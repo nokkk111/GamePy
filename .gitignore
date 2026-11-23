@@ -1,0 +1,26 @@
+# Build output
+dist/
+build/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs and local data
+*.log
+*.tmp
+.cache/
+
+# Local secrets (never commit)
+.env
+.env.*

@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1.0",
+  "id": "level-3",
+  "order": 3,
+  "title": "Write a helper function",
+  "grid": { "cols": 10, "rows": 8 },
+  "start": { "player": [1, 1] },
+  "goal": { "cell": [6, 5] },
+  "walls": [],
+  "allowed": ["move", "print"],
+  "starterCode": "def h(n):\n    for _ in range(n):\n        move(\"right\")\n\nh(5)\n",
+  "goalText": "Reach the goal. Reuse a helper function instead of writing every move by hand.",
+  "hints": [
+    "A function can take a number and repeat one action that many times.",
+    "The player needs to go right five cells and down four cells. Write a second helper for moving down.",
+    "Your second helper has the same shape as h. Only the direction inside it changes."
+  ],
+  "successText": "You reached the goal. Step through the trace and watch the call stack grow when your helper runs."
+}

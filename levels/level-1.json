@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1.0",
+  "id": "level-1",
+  "order": 1,
+  "title": "Walk to the goal",
+  "grid": { "cols": 10, "rows": 8 },
+  "start": { "player": [1, 4] },
+  "goal": { "cell": [5, 4] },
+  "walls": [],
+  "allowed": ["move", "print"],
+  "starterCode": "move(\"right\")\n",
+  "goalText": "Move the player onto the green cell.",
+  "hints": [
+    "Each call to move() moves the player one cell. Look at the picture after you run.",
+    "The goal is four cells to the right of the start.",
+    "Call move(\"right\") four times, one call on each line."
+  ],
+  "successText": "You reached the goal. Notice the player moved after each line, and the variables did not change."
+}

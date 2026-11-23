@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GamePy</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="app-header">
+    <span class="app-title">GamePy</span>
+    <span class="level-name" id="level-name">Level 1 · Walk to the goal</span>
+    <button type="button" id="run-button" disabled>Run</button>
+  </header>
+
+  <main class="workspace">
+    <section class="panel editor-panel" aria-label="Code editor">
+      <h2 class="panel-title">Code</h2>
+      <div class="panel-body" id="editor">
+        <!-- Editor with line numbers arrives in stage B (see docs/architecture.md) -->
+      </div>
+    </section>
+
+    <section class="panel world-panel" aria-label="Game world">
+      <h2 class="panel-title">World</h2>
+      <div class="panel-body" id="world">
+        <!-- Canvas renderer arrives in stage D -->
+      </div>
+    </section>
+
+    <section class="panel info-panel" aria-label="Variables and output">
+      <nav class="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true">Variables</button>
+        <button type="button" role="tab" aria-selected="false">Console</button>
+      </nav>
+      <div class="panel-body" id="info">
+        <!-- Variable table and console arrive in stage C -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="status-bar">
+    <span id="step-counter">Step – / –</span>
+    <span id="status-message">Not running</span>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

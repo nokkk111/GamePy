@@ -1,0 +1,19 @@
+{
+  "formatVersion": "1.0",
+  "id": "level-2",
+  "order": 2,
+  "title": "Repeat with a loop",
+  "grid": { "cols": 10, "rows": 8 },
+  "start": { "player": [1, 4] },
+  "goal": { "cell": [5, 4] },
+  "walls": [],
+  "allowed": ["move", "print"],
+  "starterCode": "steps = 0\nfor i in range(2):\n    move(\"right\")\n    steps = steps + 1\n",
+  "goalText": "Reach the goal. The player currently stops one cell short.",
+  "hints": [
+    "Run the program and watch the player. Where does it stop?",
+    "The loop body runs twice, so the player moves twice. Count how many moves you need.",
+    "Look at the number inside range(...). It should match the number of cells you need to cross."
+  ],
+  "successText": "You reached the goal. The loop ran four times, and steps counts how many moves you made."
+}

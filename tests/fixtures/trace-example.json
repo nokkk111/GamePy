@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "pyodideVersion": "0.28.0",
+    "pythonVersion": "3.12.1",
+    "levelId": "level-2",
+    "startedAt": "2026-12-01T10:15:00Z",
+    "durationMs": 412,
+    "sourceHash": "sha256:replace-with-real-hash"
+  },
+  "source": "steps = 0\nfor i in range(2):\n    move(\"right\")\n    steps = steps + 1\n",
+  "steps": [
+    {
+      "i": 0,
+      "event": "line",
+      "line": 1,
+      "frames": [{ "name": "<module>", "line": 1, "vars": {} }]
+    },
+    {
+      "i": 1,
+      "event": "line",
+      "line": 2,
+      "frames": [{ "name": "<module>", "line": 2, "vars": { "steps": 0 } }]
+    },
+    {
+      "i": 2,
+      "event": "line",
+      "line": 3,
+      "frames": [{ "name": "<module>", "line": 3, "vars": { "steps": 0, "i": 0 } }],
+      "world": { "player": [4, 5], "goalReached": false, "collected": [] }
+    },
+    {
+      "i": 3,
+      "event": "output",
+      "output": { "stream": "stdout", "text": "moved right\n" }
+    },
+    {
+      "i": 4,
+      "event": "line",
+      "line": 4,
+      "frames": [{ "name": "<module>", "line": 4, "vars": { "steps": 0, "i": 0 } }],
+      "world": { "player": [5, 5], "goalReached": false, "collected": [] }
+    },
+    {
+      "i": 5,
+      "event": "line",
+      "line": 2,
+      "frames": [{ "name": "<module>", "line": 2, "vars": { "steps": 1, "i": 0 } }]
+    }
+  ],
+  "result": { "status": "ok" }
+}
