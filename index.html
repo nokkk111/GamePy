@@ -17,7 +17,13 @@
     <section class="panel editor-panel" aria-label="Code editor">
       <h2 class="panel-title">Code</h2>
       <div class="panel-body" id="editor">
-        <!-- Editor with line numbers arrives in stage B (see docs/architecture.md) -->
+        <textarea id="code-input" spellcheck="false" autocomplete="off"
+          aria-label="Python code"># Level 1: walk to the goal
+steps = 0
+for i in range(3):
+    steps = steps + 1
+    print("step", steps)
+</textarea>
       </div>
     </section>
 
@@ -28,20 +34,21 @@
       </div>
     </section>
 
-    <section class="panel info-panel" aria-label="Variables and output">
+    <section class="panel info-panel" aria-label="Console and variables">
       <nav class="tabs" role="tablist">
-        <button type="button" role="tab" aria-selected="true">Variables</button>
-        <button type="button" role="tab" aria-selected="false">Console</button>
+        <button type="button" role="tab" id="tab-variables" aria-selected="false">Variables</button>
+        <button type="button" role="tab" id="tab-console" aria-selected="true">Console</button>
       </nav>
       <div class="panel-body" id="info">
-        <!-- Variable table and console arrive in stage C -->
+        <div id="console-output" aria-live="polite"></div>
+        <p id="variables-placeholder" hidden>Variables appear here after a run (stage C).</p>
       </div>
     </section>
   </main>
 
   <footer class="status-bar">
     <span id="step-counter">Step – / –</span>
-    <span id="status-message">Not running</span>
+    <span id="status-message">Loading Python…</span>
   </footer>
 
   <script src="js/app.js" defer></script>
