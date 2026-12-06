@@ -24,3 +24,6 @@ desktop.ini
 # Local secrets (never commit)
 .env
 .env.*
+
+# Publisher PDFs kept locally for reading only (not redistributed)
+docs/reference/
