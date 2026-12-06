@@ -9,14 +9,14 @@ No installation, no account, and no code leaves the learner's machine: Python ru
 | Item | Date | State |
 |---|---|---|
 | Project plan | 2026-11-12 | Done |
-| User stories | 2026-11-20 | Done (`docs/user-stories.md`) |
-| Architecture and trace format | 2026-11-24 | Done (`docs/architecture.md`, `docs/trace-format.md`) |
+| User stories | 2026-11-20 | Done (`docs/user-stories.docx`) |
+| Architecture and trace format | 2026-11-24 | Done (`docs/architecture.docx`, `docs/trace-format.docx`) |
 | Five interface wireframes | 2026-11-21 | Done (`docs/wireframes/`) |
 | Level file format and three levels | 2027-02-08 (ahead of plan) | Draft (`levels/`) |
-| Python runs in the page | 2026-12-06 | Not started |
+| Python runs in the page | 2026-12-06 | **Done** — Pyodide 0.29.5 (CPython 3.13.2) runs the editor code and captures output |
 | Trace recorder | 2026-12-10 | Not started |
 
-The page is currently a static skeleton: layout only, no runtime. The backlog in `docs/backlog.xlsx` is the authoritative order of work.
+The page now runs real Python: press Run and the program's `print` output appears in the console, with errors shown in red. Line-by-line recording, the replay controls and the game view land in the stages listed in `docs/backlog.xlsx`.
 
 ## Run locally
 
@@ -40,23 +40,23 @@ GamePy/
 ├─ levels/               level definitions (data, not code)
 ├─ tests/fixtures/       sample trace used before the recorder exists
 └─ docs/
-   ├─ trace-format.md    data contract for one run (v1.0, frozen)
-   ├─ architecture.md    components, data flow, failure handling
-   ├─ user-stories.md    stories and acceptance criteria
+   ├─ trace-format.docx  data contract for one run (v1.0, frozen)
+   ├─ architecture.docx  components, data flow, failure handling
+   ├─ user-stories.docx  stories and acceptance criteria
    ├─ backlog.xlsx       task order and status
    └─ wireframes/        five low-fidelity screens (SVG)
 ```
 
 ## Key decisions
 
-- **One trace, many views.** Every panel renders from the same trace document and step index, so the highlighted line, the variable table and the game picture cannot fall out of step. See `docs/trace-format.md`.
+- **One trace, many views.** Every panel renders from the same trace document and step index, so the highlighted line, the variable table and the game picture cannot fall out of step. See `docs/trace-format.docx`.
 - **Client-side only.** Static hosting on GitHub Pages; no server, no database, no learner data uploaded.
 - **Bounded execution.** Step cap, time cap and a blocked-import list, so a wrong loop cannot freeze the page.
 - **Levels are data.** A teacher adds a level by editing a JSON file; no source changes.
 
 ## Data contract
 
-`docs/trace-format.md` is frozen at v1.0. Any structural change must bump `meta.schemaVersion` and be recorded in the progress report.
+`docs/trace-format.docx` is frozen at v1.0. Any structural change must bump `meta.schemaVersion` and be recorded in the progress report.
 
 ## Licence
 
