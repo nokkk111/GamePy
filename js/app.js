@@ -3,6 +3,7 @@
 // Later stages (docs/backlog.xlsx): trace recorder (10 Dec), Run wired to steps
 // (20 Dec), replay controls (8 Jan). Data contract: docs/trace-format.docx (v1.0).
 
+// The campus network could not reach cdn.jsdelivr.net; I solved it with the Clash proxy.
 const PYODIDE_URL = "https://fastly.jsdelivr.net/pyodide/v0.29.5/full/";
 
 const els = {
